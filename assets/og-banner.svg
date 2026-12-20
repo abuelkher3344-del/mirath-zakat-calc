@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" direction="rtl">
+  <defs>
+    <linearGradient id="ogBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#072b1b"/>
+      <stop offset="55%" stop-color="#0f5132"/>
+      <stop offset="100%" stop-color="#155e3d"/>
+    </linearGradient>
+    <linearGradient id="ogGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f3d67a"/>
+      <stop offset="100%" stop-color="#c89d3c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <rect x="34" y="34" width="1132" height="562" rx="28" fill="none" stroke="#d4a942" stroke-opacity="0.45" stroke-width="3"/>
+  <!-- Decorative subtle circles -->
+  <circle cx="160" cy="140" r="180" fill="#c89d3c" fill-opacity="0.06"/>
+  <circle cx="1050" cy="510" r="220" fill="#34d399" fill-opacity="0.06"/>
+  <!-- Emblem on left -->
+  <g transform="translate(86,155)">
+    <rect width="260" height="260" rx="56" fill="#0b3d26" stroke="#d4a942" stroke-width="4" stroke-opacity="0.65"/>
+    <path d="M142 42a22 22 0 1 0 0 42 18 18 0 1 1 0-42z" fill="#f3d67a"/>
+    <rect x="125" y="90" width="10" height="102" rx="5" fill="#d4a942"/>
+    <circle cx="130" cy="90" r="9" fill="#f3d67a"/>
+    <path d="M58 106h144" stroke="#d4a942" stroke-width="8" stroke-linecap="round"/>
+    <path d="M68 106l-18 50M68 106l18 50" stroke="#d4a942" stroke-width="4"/>
+    <path d="M44 156h48c-2 18-12 28-24 28s-22-10-24-28z" fill="#f3d67a"/>
+    <path d="M192 106l-18 50M192 106l18 50" stroke="#d4a942" stroke-width="4"/>
+    <path d="M168 156h48c-2 18-12 28-24 28s-22-10-24-28z" fill="#f3d67a"/>
+    <rect x="86" y="192" width="88" height="14" rx="7" fill="#d4a942"/>
+    <rect x="74" y="206" width="112" height="10" rx="5" fill="#f3d67a"/>
+  </g>
+  <!-- Title & subtitle on right -->
+  <text x="1110" y="210" text-anchor="end" font-family="Cairo, Tajawal, Arial, sans-serif" font-size="26" font-weight="700" fill="#f3d67a">منظومة أبو الخير للتقنية — أدوات شرعية مجانية</text>
+  <text x="1110" y="295" text-anchor="end" font-family="Cairo, Tajawal, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">حاسبة المواريث والزكاة</text>
+  <text x="1110" y="362" text-anchor="end" font-family="Cairo, Tajawal, Arial, sans-serif" font-size="48" font-weight="800" fill="#d4a942">والحقوق الشرعية</text>
+  <text x="1110" y="428" text-anchor="end" font-family="Cairo, Tajawal, Arial, sans-serif" font-size="26" fill="#d1fae5">حساب المواريث • تصفية التركة • العدة الشرعية • الزكاة • صانع الوصية</text>
+  <!-- Pills -->
+  <rect x="920" y="476" width="190" height="48" rx="24" fill="#146c43" stroke="#d4a942" stroke-opacity="0.5"/>
+  <text x="1015" y="508" text-anchor="middle" font-family="Cairo, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">خصوصية 100% محلياً</text>
+  <rect x="705" y="476" width="195" height="48" rx="24" fill="#146c43" stroke="#d4a942" stroke-opacity="0.5"/>
+  <text x="802" y="508" text-anchor="middle" font-family="Cairo, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">تصوير وصية بالكاميرا</text>
+  <rect x="495" y="476" width="190" height="48" rx="24" fill="#146c43" stroke="#d4a942" stroke-opacity="0.5"/>
+  <text x="590" y="508" text-anchor="middle" font-family="Cairo, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">طباعة PDF وتفقيط</text>
+  <text x="1110" y="568" text-anchor="end" font-family="Arial, sans-serif" font-size="20" fill="#a7f3d0">abuelkher3344-del.github.io/mirath-zakat-calc/</text>
+</svg>

@@ -1,0 +1,61 @@
+{
+  "id": "./",
+  "name": "حاسبة المواريث والزكاة والحقوق الشرعية",
+  "short_name": "المواريث والزكاة",
+  "description": "منصة عربية شاملة لحساب المواريث وتصفية التركة والعدة الشرعية وحساب الزكاة وزكاة الفطر والكفارات وصانع مسودة الوصية مع تصوير المستندات بالكاميرا.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f8f7",
+  "theme_color": "#0f5132",
+  "categories": ["finance", "utilities", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "حاسبة المواريث",
+      "short_name": "المواريث",
+      "url": "./index.html#mirath-section"
+    },
+    {
+      "name": "تصفية التركة",
+      "short_name": "التركة",
+      "url": "./index.html#estate-section"
+    },
+    {
+      "name": "حاسبة الزكاة",
+      "short_name": "الزكاة",
+      "url": "./index.html#zakat-section"
+    },
+    {
+      "name": "العدة الشرعية",
+      "short_name": "العدة",
+      "url": "./index.html#iddah-section"
+    },
+    {
+      "name": "صانع الوصية والكاميرا",
+      "short_name": "الوصية",
+      "url": "./index.html#will-section"
+    }
+  ]
+}

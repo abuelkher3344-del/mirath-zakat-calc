@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light" data-font="auto">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حاسبة المواريث والزكاة والحقوق الشرعية | حساب المواريث وتصفية التركة والعدة والزكاة والوصية</title>
+  <meta name="description" content="حاسبة المواريث والزكاة والحقوق الشرعية الشاملة: حساب المواريث بالفروض والعصبات والحجب، تصفية التركة وتوزيع الأعيان، العدة الشرعية بالهجري والميلادي، الزكاة وزكاة الفطر والكفارات، وصانع مسودة الوصية مع تصوير المستندات بالكاميرا.">
+  <meta name="keywords" content="حاسبة المواريث والزكاة والحقوق الشرعية, حساب المواريث, تصفية التركة, العدة الشرعية, الزكاة, الوصية, زكاة الفطر, كفارة اليمين, فدية الصيام, تقسيم الميراث">
+  <meta name="author" content="محمود أبو الخير — أبو الخير للتقنية">
+  <meta name="theme-color" content="#0f5132">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://abuelkher3344-del.github.io/mirath-zakat-calc/">
+
+  <!-- Icons & PWA -->
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512x512.png">
+  <link rel="apple-touch-icon" href="assets/icon-192x192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Open Graph & Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:site_name" content="حاسبة المواريث والزكاة والحقوق الشرعية">
+  <meta property="og:title" content="حاسبة المواريث والزكاة والحقوق الشرعية | حساب المواريث وتصفية التركة والعدة والزكاة والوصية">
+  <meta property="og:description" content="منصة عربية مجانية تشمل حساب المواريث، تصفية التركة، حقوق الأسرة، العدة الشرعية، الزكاة، زكاة الفطر والكفارات، وصانع مسودة الوصية مع الكاميرا.">
+  <meta property="og:url" content="https://abuelkher3344-del.github.io/mirath-zakat-calc/">
+  <meta property="og:image" content="https://abuelkher3344-del.github.io/mirath-zakat-calc/assets/og-banner.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="حاسبة المواريث والزكاة والحقوق الشرعية">
+  <meta name="twitter:description" content="حساب المواريث وتصفية التركة والعدة الشرعية والزكاة وصانع الوصية مع تصوير المستندات محلياً.">
+
+  <!-- 3 Arabic Fonts (UI/Calculations, Headings/Cards, Formal/Will & PDF) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Apply saved theme & font before first paint -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('mirath_zakat_theme');
+        if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+        var f = localStorage.getItem('mirath_zakat_font');
+        if (f && ['auto', 'ui', 'display', 'formal'].indexOf(f) !== -1) document.documentElement.setAttribute('data-font', f);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "حاسبة المواريث والزكاة والحقوق الشرعية",
+        "url": "https://abuelkher3344-del.github.io/mirath-zakat-calc/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "inLanguage": "ar",
+        "isAccessibleForFree": true,
+        "description": "منصة عربية استرشادية متكاملة تشمل حساب المواريث وتصفية التركة والعدة الشرعية وحاسبة الزكاة وزكاة الفطر والكفارات وصانع مسودة الوصية مع تصوير المستندات محلياً.",
+        "author": {
+          "@type": "Person",
+          "name": "محمود أبو الخير"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "أبو الخير للتقنية",
+          "url": "https://abuelkher3344-del.github.io/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "هل تغني حاسبة المواريث والزكاة عن الفتوى أو القضاء؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا، جميع الحسابات والنماذج استرشادية وتثقيفية ولا تغني عن استشارة أهل العلم المعتمدين أو دار الإفتاء أو القضاء الشرعي المختص عند التوزيع الفعلي للتركة أو النزاعات."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل تُرفع صور الوصايا والمستندات التي أصورها بالكاميرا إلى الإنترنت؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا مطلقاً. جميع الحسابات وصور المستندات والوصايا تُعالج وتُحفظ محلياً داخل متصفحك فقط عبر IndexedDB أو LocalStorage، ولا تُرسل أي بيانات إلى أي خادم خارجي."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ما الفرق بين مذهب الجمهور ومذهب أبي حنيفة في حساب المواريث للجد مع الإخوة؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "على مذهب أبي حنيفة يحجب الجد الصحيح الإخوة والأخوات الأشقاء ولأب، بينما على مذهب الجمهور يشاركهم الجد ويأخذ الأحظ له من المقاسمة أو ثلث الباقي أو سدس جميع المال."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "كيف تُحسب الوصية في تصفية التركة؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "تُخصم مؤن التجهيز والدفن والديون أولاً، ثم تُنفذ الوصية الشرعية من الباقي بحد أقصى الثلث، وما زاد عن الثلث لا ينفذ إلا بإجازة الورثة الرشداء."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">الانتقال إلى المحتوى الرئيسي</a>
+
+  <!-- ==================== Top Header with Dropdown Navigation ==================== -->
+  <header class="site-header no-print">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="حاسبة المواريث والزكاة والحقوق الشرعية">
+        <img class="brand-icon" src="assets/icon.svg" alt="شعار حاسبة المواريث والزكاة" width="42" height="42">
+        <div class="brand-text">
+          <span class="brand-title">المواريث والزكاة</span>
+          <span class="brand-sub">حساب المواريث • التركة • العدة • الوصية</span>
+        </div>
+      </a>
+
+      <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-expanded="false" aria-controls="mainNav">
+        ☰ القائمة
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <ul class="nav-list">
+          <li class="nav-dropdown">
+            <button type="button" class="dropdown-toggle" aria-expanded="false">
+              المواريث والتركة <span class="dropdown-caret">▾</span>
+            </button>
+            <div class="dropdown-menu">
+              <a href="#mirath-section">حاسبة المواريث الشرعية<small>الفروض والعصبات والحجب والتفقيط</small></a>
+              <a href="#estate-section">تصفية التركة وتوزيع الأعيان<small>مؤن التجهيز والديون والوصية والعقار والأسهم</small></a>
+            </div>
+          </li>
+          <li class="nav-dropdown">
+            <button type="button" class="dropdown-toggle" aria-expanded="false">
+              الزكاة والكفارات <span class="dropdown-caret">▾</span>
+            </button>
+            <div class="dropdown-menu">
+              <a href="#zakat-section">حاسبة الزكاة الشاملة<small>النقد، الذهب والفضة، التجارة، الأسهم</small></a>
+              <a href="#fitr-section">زكاة الفطر والفدية والكفارات<small>مصر / السعودية / مخصص</small></a>
+            </div>
+          </li>
+          <li class="nav-dropdown">
+            <button type="button" class="dropdown-toggle" aria-expanded="false">
+              الأسرة والعدة <span class="dropdown-caret">▾</span>
+            </button>
+            <div class="dropdown-menu">
+              <a href="#rights-section">الحقوق الشرعية والأسرة<small>الزوجة، المطلقة، الأرملة، الابن، البنت، العم، الخال</small></a>
+              <a href="#iddah-section">حاسبة العدة الشرعية<small>الوفاة، الطلاق، الحمل، الخُلع (هجري وميلادي)</small></a>
+            </div>
+          </li>
+          <li class="nav-dropdown">
+            <button type="button" class="dropdown-toggle" aria-expanded="false">
+              الوصية والمستندات <span class="dropdown-caret">▾</span>
+            </button>
+            <div class="dropdown-menu">
+              <a href="#will-section">صانع مسودة الوصية الشرعية<small>معاينة A4 وطباعة PDF ومشاركة واتساب</small></a>
+              <a href="#camera-section">تصوير وصية / مستند بالكاميرا<small>معاينة وتدوير وقص وحفظ محلي آمن</small></a>
+            </div>
+          </li>
+          <li class="nav-dropdown">
+            <button type="button" class="dropdown-toggle" aria-expanded="false">
+              المزيد <span class="dropdown-caret">▾</span>
+            </button>
+            <div class="dropdown-menu">
+              <a href="#trust-section">الضمانات والتوثيق<small>التنبيه الشرعي والقانوني وجاهزية TWA</small></a>
+              <a href="#faq-section">الأسئلة الشائعة<small>إجابات مختصرة وواضحة</small></a>
+              <a href="privacy.html">سياسة الخصوصية<small>حفظ البيانات محلياً على جهازك فقط</small></a>
+              <a href="https://abuelkher3344-del.github.io/" target="_blank" rel="noopener noreferrer">بوابة أبو الخير للتقنية<small>العودة إلى المنظومة الرئيسية</small></a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <select id="fontModeSelect" class="font-select" aria-label="اختيار الخط العربي">
+          <option value="auto">خط: تلقائي (3 خطوط)</option>
+          <option value="ui">خط واجهات وحسابات</option>
+          <option value="display">خط عناوين وبطاقات</option>
+          <option value="formal">خط رسمي للوصايا</option>
+        </select>
+        <button type="button" id="themeToggleBtn" class="theme-toggle" aria-label="تبديل الوضع الليلي والنهاري">
+          <span id="themeToggleIcon">🌙</span>
+          <span id="themeToggleLabel">ليلي</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- ==================== Hero ==================== -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div>
+          <span class="hero-kicker">منصة شرعية عربية مجانية • RTL • جاهزة لتطبيق أندرويد TWA</span>
+          <h1>حاسبة المواريث والزكاة والحقوق الشرعية</h1>
+          <p class="hero-desc">
+            أداة عربية متكاملة وسريعة تشمل <strong>حساب المواريث</strong> بالكسور المضبوطة والتفقيط، و<strong>تصفية التركة</strong> وتوزيع العقار والأرض والأسهم، وحاسبة <strong>العدة الشرعية</strong>، وحاسبة <strong>الزكاة</strong> وزكاة الفطر والكفارات، وصانع مسودة <strong>الوصية</strong> مع التصوير والحفظ المحلي بالكاميرا.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#mirath-section">ابدأ حساب المواريث</a>
+            <a class="btn btn-hero-outline" href="#will-section">إنشاء مسودة الوصية</a>
+            <a class="btn btn-hero-outline" href="#camera-section">تصوير وصية بالكاميرا</a>
+          </div>
+        </div>
+        <div class="hero-quick-grid">
+          <a class="quick-tile" href="#mirath-section"><strong>حساب المواريث</strong><span>الفروض والعصبات والحجب</span></a>
+          <a class="quick-tile" href="#estate-section"><strong>تصفية التركة</strong><span>حد الثلث وتوزيع الأعيان</span></a>
+          <a class="quick-tile" href="#zakat-section"><strong>حاسبة الزكاة</strong><span>النقد والذهب والتجارة والأسهم</span></a>
+          <a class="quick-tile" href="#iddah-section"><strong>العدة الشرعية</strong><span>وفاة وطلاق وحمل بالهجري</span></a>
+          <a class="quick-tile" href="#rights-section"><strong>حقوق الأسرة</strong><span>7 تبويبات مع الآيات والأدلة</span></a>
+          <a class="quick-tile" href="#fitr-section"><strong>الفطر والكفارات</strong><span>مصر والسعودية ومخصص</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== Legal / Sharia Disclaimer Strip ==================== -->
+    <div class="disclaimer-strip" role="note" aria-label="تنبيه شرعي وقانوني">
+      <div class="container">
+        <span class="disclaimer-badge">تنبيه شرعي وقانوني</span>
+        <span>جميع الحسابات والنماذج في هذه المنصة <strong>استرشادية وتثقيفية فقط</strong> ولا تغني عن الفتوى الشرعية المعتمدة أو دار الإفتاء أو القضاء المختص. جميع بياناتك وصورك تُحفظ محلياً على جهازك فقط.</span>
+      </div>
+    </div>
+
+    <!-- ==================== 1. Mirath Calculator ==================== -->
+    <section class="calc-section" id="mirath-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">أولاً • الفرائض والكسور المضبوطة</span>
+            <h2 class="section-title">حاسبة المواريث الشرعية</h2>
+            <p class="section-sub">أدخل عدد الورثة وقيمة التركة ليتم حساب الفروض والعصبات والحجب والعول والرد والعمريتين وذوي الأرحام مع التفقيط العربي الكامل.</p>
+          </div>
+          <div class="btn-row" style="margin:0;">
+            <button type="button" class="btn btn-sm btn-outline" id="mirathExampleBtn">مثال تجريبي</button>
+            <button type="button" class="btn btn-sm btn-danger-outline" id="mirathResetBtn">تصفير الورثة</button>
+          </div>
+        </div>
+
+        <div class="card mirath-input-card">
+          <div class="grid-3">
+            <div class="field">
+              <label for="mirathEstateAmount">قيمة التركة الصافية (للتوزيع)</label>
+              <input id="mirathEstateAmount" class="input" type="number" min="0" step="any" value="240000" placeholder="مثال: 240000">
+            </div>
+            <div class="field">
+              <label for="mirathCurrency">العملة والتفقيط</label>
+              <select id="mirathCurrency" class="input">
+                <option value="EGP">جنيه مصري (ج.م)</option>
+                <option value="SAR">ريال سعودي (ر.س)</option>
+                <option value="AED">درهم إماراتي (د.إ)</option>
+                <option value="KWD">دينار كويتي (د.ك)</option>
+                <option value="USD">دولار أمريكي ($)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mirathDoctrine">مذهب الجد مع الإخوة</label>
+              <select id="mirathDoctrine" class="input">
+                <option value="majority">مذهب الجمهور (الأحظ للجد مع الإخوة)</option>
+                <option value="hanafi">مذهب أبي حنيفة (الجد يحجب الإخوة)</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="heirsGroupsContainer"></div>
+
+          <div class="btn-row no-print">
+            <button type="button" class="btn btn-primary" id="mirathCalcBtn">حساب المواريث الآن</button>
+            <button type="button" class="btn btn-gold" id="sendToEstateBtn">إرسال الورثة إلى تصفية التركة</button>
+            <button type="button" class="btn btn-outline" id="printMirathBtn">طباعة التقرير PDF</button>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3 class="card-title">نتيجة توزيع المواريث والتفقيط</h3>
+          <div id="mirathOutput"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. Estate Liquidation & Assets ==================== -->
+    <section class="calc-section alt-bg" id="estate-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">ثانياً • الترتيب الشرعي للحقوق المتعلقة بالتركة</span>
+            <h2 class="section-title">حاسبة تصفية التركة وتوزيع الأعيان</h2>
+            <p class="section-sub">خصم مؤن التجهيز والديون والوصية (مع تنبيه حد الثلث)، ثم توزيع صافي التركة نقداً أو توزيع العقار والأرض والأسهم بالقيراط والنسب.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="grid-4">
+            <div class="field">
+              <label for="estateGross">إجمالي التركة</label>
+              <input id="estateGross" class="input" type="number" min="0" step="any" value="1500000">
+            </div>
+            <div class="field">
+              <label for="estateFuneral">مؤن التجهيز والدفن</label>
+              <input id="estateFuneral" class="input" type="number" min="0" step="any" value="15000">
+            </div>
+            <div class="field">
+              <label for="estateDebts">الديون ومؤخر الصداق</label>
+              <input id="estateDebts" class="input" type="number" min="0" step="any" value="85000">
+            </div>
+            <div class="field">
+              <label for="estateWill">الوصية المطلوبة (لغير وارث)</label>
+              <input id="estateWill" class="input" type="number" min="0" step="any" value="200000">
+            </div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+            <label class="checkbox-row">
+              <input type="checkbox" id="estateApproveExcess">
+              <span>إجازة جميع الورثة الرشداء لما زاد عن ثلث التركة في الوصية</span>
+            </label>
+            <div class="field" style="margin:0;min-width:170px;">
+              <select id="estateCurrency" class="input" aria-label="عملة تصفية التركة">
+                <option value="EGP">جنيه مصري (ج.م)</option>
+                <option value="SAR">ريال سعودي (ر.س)</option>
+                <option value="AED">درهم إماراتي (د.إ)</option>
+                <option value="KWD">دينار كويتي (د.ك)</option>
+                <option value="USD">دولار أمريكي ($)</option>
+              </select>
+            </div>
+          </div>
+
+          <hr style="border:none;border-top:1px solid var(--border);margin:16px 0;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+            <h3 style="margin:0;font-size:1.02rem;">الأعيان المطلوب توزيعها (عقار / أرض / أسهم)</h3>
+            <button type="button" class="btn btn-sm btn-outline" id="addAssetBtn">+ إضافة عين جديدة</button>
+          </div>
+          <div id="estateAssetsList"></div>
+        </div>
+
+        <div class="card" style="margin-top:16px;">
+          <h3 class="card-title">ملخص تصفية التركة وتوزيع الأعيان</h3>
+          <div id="estateOutput"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. Rights & Family Tabs ==================== -->
+    <section class="calc-section" id="rights-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">ثالثاً • التوعية الشرعية والأسرية</span>
+            <h2 class="section-title">قسم الحقوق الشرعية والأسرة</h2>
+            <p class="section-sub">تبويبات واضحة لحقوق الزوجة والمطلقة والأرملة والابن والبنت والعم والخال مع الآيات والأحكام العامة.</p>
+          </div>
+        </div>
+        <div class="tabs-bar" id="rightsTabsBar" role="tablist" aria-label="تبويبات الحقوق الشرعية"></div>
+        <div id="rightsTabPanel" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. Iddah Calculator ==================== -->
+    <section class="calc-section alt-bg" id="iddah-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">رابعاً • التقويم الهجري والميلادي</span>
+            <h2 class="section-title">حاسبة العدة الشرعية</h2>
+            <p class="section-sub">احسب مدة العدة وتاريخ نهايتها بالهجري والميلادي لحالات الوفاة والطلاق والحمل والخُلع وقبل الدخول.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="grid-3">
+            <div class="field">
+              <label for="iddahType">نوع العدة</label>
+              <select id="iddahType" class="input">
+                <option value="death">عدة الوفاة (غير حامل — 4 أشهر و10 أيام)</option>
+                <option value="death_pregnant">عدة الوفاة (حامل — وضع الحمل)</option>
+                <option value="divorce_menstruating">عدة الطلاق (ذات حيض — 3 قروء)</option>
+                <option value="divorce_months">عدة الطلاق (آيسة أو صغيرة — 3 أشهر)</option>
+                <option value="divorce_pregnant">عدة الطلاق (حامل — وضع الحمل)</option>
+                <option value="khul">عدة الخُلع (عرض الرأيين الشرعيين)</option>
+                <option value="divorce_before_consummation">الطلاق قبل الدخول (لا عدة)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="iddahStartDate">تاريخ الوفاة / الطلاق (ميلادي)</label>
+              <input id="iddahStartDate" class="input" type="date">
+            </div>
+            <div class="field" id="iddahCycleWrap" hidden>
+              <label for="iddahCycleLength">متوسط طول الدورة الشهرية (يوم)</label>
+              <input id="iddahCycleLength" class="input" type="number" min="21" max="45" value="28">
+            </div>
+            <div class="field" id="iddahDeliveryWrap" hidden>
+              <label for="iddahDeliveryDate">تاريخ الولادة المتوقع (اختياري)</label>
+              <input id="iddahDeliveryDate" class="input" type="date">
+            </div>
+          </div>
+          <div id="iddahOutput" style="margin-top:14px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. Comprehensive Zakat Calculator ==================== -->
+    <section class="calc-section" id="zakat-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">خامساً • الزكاة السنوية والنصاب التلقائي</span>
+            <h2 class="section-title">حاسبة الزكاة الشاملة</h2>
+            <p class="section-sub">تشمل النقد والمدخرات، الذهب بعياراته (24 / 21 / 18) والفضة، عروض التجارة، والأسهم مع حساب النصاب والزكاة والتفقيط.</p>
+          </div>
+        </div>
+
+        <form class="card" id="zakatForm" onsubmit="return false;">
+          <div class="grid-4">
+            <div class="field">
+              <label for="zakatCurrency">العملة</label>
+              <select id="zakatCurrency" class="input">
+                <option value="EGP">جنيه مصري (ج.م)</option>
+                <option value="SAR">ريال سعودي (ر.س)</option>
+                <option value="AED">درهم إماراتي (د.إ)</option>
+                <option value="KWD">دينار كويتي (د.ك)</option>
+                <option value="USD">دولار أمريكي ($)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="zakatNisabStd">معيار النصاب</label>
+              <select id="zakatNisabStd" class="input">
+                <option value="gold">نصاب الذهب (85 جم عيار 24)</option>
+                <option value="silver">نصاب الفضة (595 جم — الأحوط للفقراء)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="zakatGoldPrice">سعر جرام الذهب عيار 24 اليوم</label>
+              <input id="zakatGoldPrice" class="input" type="number" min="0" step="any" value="4200">
+            </div>
+            <div class="field">
+              <label for="zakatSilverPrice">سعر جرام الفضة اليوم</label>
+              <input id="zakatSilverPrice" class="input" type="number" min="0" step="any" value="55">
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-top:8px;">
+            <div class="card" style="background:var(--bg);margin:0;">
+              <h4 style="margin:0 0 10px;color:var(--primary);">1. النقد والمدخرات</h4>
+              <div class="grid-2">
+                <div class="field"><label for="zakatCash">نقد باليد</label><input id="zakatCash" class="input" type="number" min="0" step="any" value="50000"></div>
+                <div class="field"><label for="zakatBank">أرصدة بنكية وشهادات</label><input id="zakatBank" class="input" type="number" min="0" step="any" value="200000"></div>
+                <div class="field"><label for="zakatReceivable">ديون لك مرجوة السداد</label><input id="zakatReceivable" class="input" type="number" min="0" step="any" value="0"></div>
+                <div class="field"><label for="zakatPayable">ديون عليك حالّة (تُخصم)</label><input id="zakatPayable" class="input" type="number" min="0" step="any" value="0"></div>
+              </div>
+            </div>
+
+            <div class="card" style="background:var(--bg);margin:0;">
+              <h4 style="margin:0 0 10px;color:var(--primary);">2. الذهب والفضة (بالجرام)</h4>
+              <div class="grid-2">
+                <div class="field"><label for="zakatGold24">ذهب عيار 24 (جم)</label><input id="zakatGold24" class="input" type="number" min="0" step="any" value="0"></div>
+                <div class="field"><label for="zakatGold21">ذهب عيار 21 (جم)</label><input id="zakatGold21" class="input" type="number" min="0" step="any" value="40"></div>
+                <div class="field"><label for="zakatGold18">ذهب عيار 18 (جم)</label><input id="zakatGold18" class="input" type="number" min="0" step="any" value="0"></div>
+                <div class="field"><label for="zakatSilverGrams">فضة خالصة (جم)</label><input id="zakatSilverGrams" class="input" type="number" min="0" step="any" value="0"></div>
+              </div>
+              <label class="checkbox-row"><input id="zakatIncludeJewelry" type="checkbox"><span>احتساب حُلي الزينة (وفق الأحناف والأحوط)</span></label>
+            </div>
+
+            <div class="card" style="background:var(--bg);margin:0;">
+              <h4 style="margin:0 0 10px;color:var(--primary);">3. عروض التجارة</h4>
+              <div class="grid-2">
+                <div class="field"><label for="zakatInventory">قيمة البضاعة بسعر السوق</label><input id="zakatInventory" class="input" type="number" min="0" step="any" value="0"></div>
+                <div class="field"><label for="zakatTradeCash">نقدية النشاط التجاري</label><input id="zakatTradeCash" class="input" type="number" min="0" step="any" value="0"></div>
+                <div class="field"><label for="zakatTradeRec">ذمم عملاء مرجوة</label><input id="zakatTradeRec" class="input" type="number" min="0" step="any" value="0"></div>
+                <div class="field"><label for="zakatTradePay">ديون موردين حالّة (تُخصم)</label><input id="zakatTradePay" class="input" type="number" min="0" step="any" value="0"></div>
+              </div>
+            </div>
+
+            <div class="card" style="background:var(--bg);margin:0;">
+              <h4 style="margin:0 0 10px;color:var(--primary);">4. الأسهم والحول</h4>
+              <div class="grid-2">
+                <div class="field"><label for="zakatStocksTrading">أسهم مضاربة (القيمة السوقية)</label><input id="zakatStocksTrading" class="input" type="number" min="0" step="any" value="0"></div>
+                <div class="field"><label for="zakatStocksInvest">أسهم استثمار طويلة الأجل</label><input id="zakatStocksInvest" class="input" type="number" min="0" step="any" value="0"></div>
+                <div class="field"><label for="zakatStocksPct">نسبة الوعاء للأسهم الاستثمارية (%)</label><input id="zakatStocksPct" class="input" type="number" min="0" max="100" value="30"></div>
+                <div class="field">
+                  <label for="zakatCalType">سنة الحول</label>
+                  <select id="zakatCalType" class="input">
+                    <option value="hijri">هجري (2.5%)</option>
+                    <option value="greg">ميلادي (2.5775%)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+
+        <div class="card" style="margin-top:16px;">
+          <h3 class="card-title">نتيجة حساب الزكاة الواجبة</h3>
+          <div id="zakatOutput"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. Zakat al-Fitr, Fidya & Kaffarah ==================== -->
+    <section class="calc-section alt-bg" id="fitr-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">سادساً • صدقة الفطر وفدية الصيام وكفارة اليمين</span>
+            <h2 class="section-title">حاسبة زكاة الفطر والفدية والكفارات</h2>
+            <p class="section-sub">اختر البلد (مصر / السعودية / مخصص) وعدّل القيمة السنوية المعتمدة وعدد الأفراد أو الأيام أو الأيمان.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="grid-4">
+            <div class="field">
+              <label for="fkCountry">البلد</label>
+              <select id="fkCountry" class="input">
+                <option value="EG">مصر (جنيه مصري)</option>
+                <option value="SA">السعودية (ريال سعودي)</option>
+                <option value="OTHER">دولة أخرى (مخصص)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fkFitrPeople">عدد أفراد الأسرة (زكاة الفطر)</label>
+              <input id="fkFitrPeople" class="input" type="number" min="0" value="4">
+            </div>
+            <div class="field">
+              <label for="fkFitrUnit">قيمة زكاة الفطر للفرد</label>
+              <input id="fkFitrUnit" class="input" type="number" min="0" step="any" value="35">
+            </div>
+            <div class="field">
+              <label for="fkFidyaDays">عدد أيام فدية الصيام</label>
+              <input id="fkFidyaDays" class="input" type="number" min="0" value="0">
+            </div>
+            <div class="field">
+              <label for="fkFidyaUnit">قيمة الفدية لليوم الواحد</label>
+              <input id="fkFidyaUnit" class="input" type="number" min="0" step="any" value="30">
+            </div>
+            <div class="field">
+              <label for="fkOathsCount">عدد الأيمان الحانثة (كفارة اليمين)</label>
+              <input id="fkOathsCount" class="input" type="number" min="0" value="0">
+            </div>
+            <div class="field">
+              <label for="fkMealCost">تكلفة إطعام المسكين الواحد</label>
+              <input id="fkMealCost" class="input" type="number" min="0" step="any" value="50">
+            </div>
+          </div>
+          <div id="fkOutput" style="margin-top:12px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. Will Builder ==================== -->
+    <section class="calc-section" id="will-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">سابعاً • صياغة رسمية بخط أميري</span>
+            <h2 class="section-title">صانع مسودة الوصية الشرعية</h2>
+            <p class="section-sub">أعدّ مسودة وصيتك الشرعية مع تنبيه حد الثلث، وعاينها بتنسيق A4 للطباعة أو الحفظ PDF أو مشاركة ملخص منسق عبر واتساب.</p>
+          </div>
+        </div>
+
+        <div class="grid-2 will-layout" style="align-items:start;">
+          <form class="card will-form-col" id="willForm" onsubmit="return false;">
+            <h3 class="card-title">بيانات مسودة الوصية (تُحفظ محلياً تلقائياً)</h3>
+            <div class="grid-2">
+              <div class="field"><label for="will_fullName">الاسم الكامل للموصي</label><input id="will_fullName" class="input" type="text" placeholder="الاسم الرباعي"></div>
+              <div class="field"><label for="will_nationalId">رقم الهوية / الرقم القومي</label><input id="will_nationalId" class="input" type="text" placeholder="اختياري"></div>
+              <div class="field"><label for="will_city">المدينة / الدولة</label><input id="will_city" class="input" type="text" placeholder="القاهرة / الرياض"></div>
+              <div class="field"><label for="will_dateStr">تاريخ تحرير المسودة</label><input id="will_dateStr" class="input" type="date"></div>
+              <div class="field">
+                <label for="will_currency">العملة</label>
+                <select id="will_currency" class="input">
+                  <option value="EGP">جنيه مصري (ج.م)</option>
+                  <option value="SAR">ريال سعودي (ر.س)</option>
+                  <option value="AED">درهم إماراتي (د.إ)</option>
+                  <option value="KWD">دينار كويتي (د.ك)</option>
+                  <option value="USD">دولار أمريكي ($)</option>
+                </select>
+              </div>
+              <div class="field"><label for="will_estimatedEstate">التركة التقديرية (للتحقق من الثلث)</label><input id="will_estimatedEstate" class="input" type="number" min="0" step="any" placeholder="مثال: 900000"></div>
+            </div>
+            <div class="field"><label for="will_funeralWishes">توجيهات التجهيز والدفن</label><textarea id="will_funeralWishes" class="input"></textarea></div>
+            <div class="field"><label for="will_debtsOwedByMe">الديون التي عليّ</label><textarea id="will_debtsOwedByMe" class="input" placeholder="الأسماء والمبالغ والتواريخ..."></textarea></div>
+            <div class="field"><label for="will_debtsOwedToMe">الديون والمستحقات التي لي</label><textarea id="will_debtsOwedToMe" class="input" placeholder="الأسماء والمبالغ والوثائق المثبتة..."></textarea></div>
+            <div class="field"><label for="will_trusts">الأمانات والودائع</label><textarea id="will_trusts" class="input" placeholder="تفاصيل الأمانات وأصحابها..."></textarea></div>
+            <div class="grid-2">
+              <div class="field"><label for="will_charitableAmount">مبلغ الوصية الخيرية</label><input id="will_charitableAmount" class="input" type="number" min="0" step="any" placeholder="مثال: 150000"></div>
+              <div class="field"><label for="will_executorName">الوصي المختار لتنفيذ الوصية</label><input id="will_executorName" class="input" type="text" placeholder="الاسم والصلة"></div>
+            </div>
+            <div class="field"><label for="will_charitableWill">بيان الوصية الخيرية / لغير وارث</label><textarea id="will_charitableWill" class="input" placeholder="وجوه البر والصدقة الجارية..."></textarea></div>
+            <div class="grid-2">
+              <div class="field"><label for="will_witness1">الشاهد الأول</label><input id="will_witness1" class="input" type="text"></div>
+              <div class="field"><label for="will_witness2">الشاهد الثاني</label><input id="will_witness2" class="input" type="text"></div>
+            </div>
+            <div class="field"><label for="will_extraNotes">توجيهات إضافية</label><textarea id="will_extraNotes" class="input" placeholder="أي نصائح أو إيضاحات إضافية..."></textarea></div>
+
+            <div class="btn-row will-toolbar">
+              <button type="button" class="btn btn-primary" id="willPrintBtn">طباعة / حفظ PDF</button>
+              <button type="button" class="btn btn-whatsapp" id="willWhatsAppBtn">مشاركة عبر واتساب</button>
+              <button type="button" class="btn btn-outline" id="willCopyBtn">نسخ النص</button>
+              <button type="button" class="btn btn-sm btn-outline" id="willSampleBtn">تعبئة مثال</button>
+              <button type="button" class="btn btn-sm btn-danger-outline" id="willClearBtn">مسح المسودة</button>
+            </div>
+            <div id="willActionMsg" class="doc-status is-ok" hidden></div>
+          </form>
+
+          <div>
+            <div class="will-preview-frame">
+              <div id="willPreviewBox"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. Camera & Local Document Archive ==================== -->
+    <section class="calc-section alt-bg" id="camera-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">ثامناً • خصوصية 100% داخل جهازك</span>
+            <h2 class="section-title">تصوير وصية / مستند بالكاميرا</h2>
+            <p class="section-sub">صوّر الوصايا والعقود وحجج الأراضي بالكاميرا الخلفية على الجوال أو ارفع صورة من الحاسوب، ثم دوّرها وقصّها واحفظها محلياً بأمان.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="doc-actions-zone" id="docDropZone">
+            <p style="margin:0 0 14px;font-weight:700;font-size:1.02rem;">
+              اختر طريقة إضافة الوثيقة (تُحفظ محلياً في IndexedDB / LocalStorage ولا تُرسل لأي سيرفر)
+            </p>
+            <div class="btn-row" style="justify-content:center;margin:0;">
+              <label class="btn btn-primary" for="docCameraInput">
+                📷 تصوير وصية / مستند بالكاميرا
+              </label>
+              <input id="docCameraInput" class="hidden-file-input" type="file" accept="image/*" capture="environment">
+
+              <button type="button" class="btn btn-gold" id="docLiveCamBtn">🎥 فتح الكاميرا المباشرة</button>
+
+              <label class="btn btn-outline" for="docFileInput">
+                📁 رفع ملف من الجهاز
+              </label>
+              <input id="docFileInput" class="hidden-file-input" type="file" accept="image/*">
+            </div>
+            <p style="margin:12px 0 0;font-size:0.8rem;color:var(--text-soft);">يمكنك أيضاً سحب الصورة وإفلاتها داخل هذا المربع على الكمبيوتر.</p>
+          </div>
+
+          <div id="docStatusMsg" class="doc-status is-ok" hidden></div>
+
+          <!-- Optional live camera stream -->
+          <div id="docLiveCamWrap" class="live-cam-wrap" hidden>
+            <video id="docLiveVideo" autoplay playsinline muted></video>
+            <div class="btn-row" style="justify-content:center;">
+              <button type="button" class="btn btn-gold" id="docSnapBtn">📸 التقاط الصورة</button>
+              <button type="button" class="btn btn-outline" style="color:#fff;border-color:#fff;" id="docCloseCamBtn">إغلاق الكاميرا</button>
+            </div>
+          </div>
+
+          <!-- Instant preview + rotate + crop editor -->
+          <div id="docEditorWrap" class="doc-editor-wrap" hidden>
+            <h3 class="card-title">معاينة وتحرير المستند قبل الحفظ</h3>
+            <div class="doc-canvas-box">
+              <canvas id="docEditorCanvas"></canvas>
+            </div>
+
+            <div class="btn-row" style="margin-top:0;margin-bottom:12px;">
+              <button type="button" class="btn btn-sm btn-outline" id="docRotateRightBtn">↻ تدوير 90° يمين</button>
+              <button type="button" class="btn btn-sm btn-outline" id="docRotateLeftBtn">↺ تدوير 90° يسار</button>
+              <button type="button" class="btn btn-sm btn-outline" id="docEnhanceBtn">تحسين وضوح النص</button>
+              <button type="button" class="btn btn-sm btn-outline" id="docResetEditBtn">استعادة الأصل</button>
+            </div>
+
+            <div class="crop-grid">
+              <div class="crop-slider"><label for="cropTop">قص من الأعلى</label><input id="cropTop" type="range" min="0" max="40" value="0"></div>
+              <div class="crop-slider"><label for="cropBottom">قص من الأسفل</label><input id="cropBottom" type="range" min="0" max="40" value="0"></div>
+              <div class="crop-slider"><label for="cropRight">قص من اليمين</label><input id="cropRight" type="range" min="0" max="40" value="0"></div>
+              <div class="crop-slider"><label for="cropLeft">قص من اليسار</label><input id="cropLeft" type="range" min="0" max="40" value="0"></div>
+            </div>
+            <div class="btn-row" style="margin-top:0;margin-bottom:14px;">
+              <button type="button" class="btn btn-sm btn-gold" id="docApplyCropBtn">✂️ تطبيق القص</button>
+            </div>
+
+            <div class="grid-2">
+              <div class="field"><label for="docTitleInput">عنوان المستند</label><input id="docTitleInput" class="input" type="text" placeholder="مثال: وصية موقعة / حجة عقار"></div>
+              <div class="field"><label for="docNoteInput">ملاحظة قصيرة (اختياري)</label><input id="docNoteInput" class="input" type="text" placeholder="مكان الحفظ الأصلي أو اسم الشاهد"></div>
+            </div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary" id="docSaveBtn">💾 حفظ المستند محلياً</button>
+              <button type="button" class="btn btn-danger-outline" id="docDiscardBtn">إلغاء</button>
+            </div>
+          </div>
+
+          <h3 style="margin:22px 0 6px;font-size:1.05rem;">الأرشيف المحلي للمستندات المصوّرة</h3>
+          <div id="docGallery" class="doc-gallery"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. Guarantees & Documentation ==================== -->
+    <section class="calc-section" id="trust-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">تاسعاً • الضمانات والتوثيق</span>
+            <h2 class="section-title">الخصوصية والضوابط الشرعية وجاهزية TWA</h2>
+          </div>
+        </div>
+        <div class="grid-3">
+          <div class="trust-card gold-top">
+            <h3>أداة استرشادية لا تغني عن الفتوى</h3>
+            <p>المنصة مصممة للتوضيح والحساب المبدئي السريع فقط. عند القسمة الفعلية أو وجود خلاف أو مسائل خاصة (كالمناسخات والحمل والمفقود) يُرجع لدار الإفتاء أو القضاء الشرعي.</p>
+          </div>
+          <div class="trust-card">
+            <h3>حفظ محلي 100% دون خوادم</h3>
+            <p>تعمل جميع الحاسبات ومسودة الوصية وصور الكاميرا داخل جهازك بالكامل عبر IndexedDB وLocalStorage. لا نجمع ولا نرسل أي بيانات شخصية أو مالية.</p>
+          </div>
+          <div class="trust-card">
+            <h3>جاهزة للتحويل إلى أندرويد TWA</h3>
+            <p>مزودة بملف <code>manifest.webmanifest</code>، وService Worker إصداري (<code>sw.js</code>)، وأيقونات PNG/SVG كاملة، وتصميم RTL متجاوب للعمل كتطبيق مستقل.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. FAQ ==================== -->
+    <section class="calc-section alt-bg" id="faq-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">الأسئلة الشائعة</span>
+            <h2 class="section-title">إجابات سريعة حول الاستخدام</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>هل تغني حاسبة المواريث والزكاة عن الفتوى أو القضاء؟</summary>
+            <p>لا، الأداة استرشادية وتثقيفية لتسهيل الفهم وتقدير الأنصبة والزكاة والعدة، ولا تغني عن الفتوى الشرعية المعتمدة أو الأحكام القضائية.</p>
+          </details>
+          <details class="faq-item">
+            <summary>كيف أغيّر الخط العربي أو الوضع الليلي؟</summary>
+            <p>من الشريط العلوي يمكنك اختيار أحد الخطوط الثلاثة (واجهات وحسابات / عناوين وبطاقات / رسمي للوصايا) أو الوضع التلقائي، وكذلك التبديل الفوري بين الوضع النهاري والليلي مع حفظ اختيارك.</p>
+          </details>
+          <details class="faq-item">
+            <summary>هل تعمل كاميرا تصوير الوصية على الكمبيوتر بدون كاميرا؟</summary>
+            <p>نعم، بجانب زر التصوير بالكاميرا الخلفية للجوال وزر الكاميرا المباشرة، يوجد زر «رفع ملف من الجهاز» والسحب والإفلات لإضافة أي صورة من الحاسوب.</p>
+          </details>
+          <details class="faq-item">
+            <summary>كيف أطبع الوصية أو تقرير المواريث كملف PDF نظيف؟</summary>
+            <p>اضغط على «طباعة / حفظ PDF» داخل قسم الوصية أو حاسبة المواريث؛ سيُخفي المتصفح جميع القوائم والأزرار ويخرج صفحة A4 بيضاء نظيفة حتى أثناء تفعيل الوضع الليلي.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Document Fullscreen Preview Modal -->
+  <div id="docPreviewModal" class="modal-overlay" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <strong id="docModalTitle">معاينة المستند</strong>
+        <button type="button" class="btn btn-sm btn-outline" id="docModalClose">إغلاق ✕</button>
+      </div>
+      <img id="docModalImg" alt="معاينة المستند المصوّر">
+    </div>
+  </div>
+
+  <!-- Unified Abu Elkher Portal Footer -->
+  <div id="abuelkher-unified-footer"></div>
+  <script src="https://abuelkher3344-del.github.io/components/unified-footer.js" defer></script>
+
+  <!-- Modules -->
+  <script src="js/tafqeet.js" defer></script>
+  <script src="js/mirath-engine.js" defer></script>
+  <script src="js/estate-calculator.js" defer></script>
+  <script src="js/rights-data.js" defer></script>
+  <script src="js/iddah-calculator.js" defer></script>
+  <script src="js/zakat-calculator.js" defer></script>
+  <script src="js/fitr-kaffarah.js" defer></script>
+  <script src="js/will-builder.js" defer></script>
+  <script src="js/camera-docs.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="شعار حاسبة المواريث والزكاة والحقوق الشرعية">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b3d26"/>
+      <stop offset="55%" stop-color="#0f5132"/>
+      <stop offset="100%" stop-color="#146c43"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d67a"/>
+      <stop offset="50%" stop-color="#d4a942"/>
+      <stop offset="100%" stop-color="#b58624"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="url(#bgGrad)"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="none" stroke="url(#goldGrad)" stroke-width="5" stroke-opacity="0.55"/>
+  <!-- Crescent at top -->
+  <path d="M276 86a42 42 0 1 0 0 80 34 34 0 1 1 0-80z" fill="url(#goldGrad)"/>
+  <!-- Balance pillar -->
+  <rect x="246" y="176" width="20" height="196" rx="10" fill="url(#goldGrad)"/>
+  <!-- Pillar cap -->
+  <circle cx="256" cy="176" r="18" fill="url(#goldGrad)"/>
+  <!-- Crossbar -->
+  <path d="M118 206h276" stroke="url(#goldGrad)" stroke-width="14" stroke-linecap="round"/>
+  <!-- Left pan strings -->
+  <path d="M138 206l-36 96M138 206l36 96" stroke="url(#goldGrad)" stroke-width="7" stroke-linecap="round"/>
+  <!-- Left pan -->
+  <path d="M90 302h96c-4 34-24 54-48 54s-44-20-48-54z" fill="url(#goldGrad)"/>
+  <!-- Right pan strings -->
+  <path d="M374 206l-36 96M374 206l36 96" stroke="url(#goldGrad)" stroke-width="7" stroke-linecap="round"/>
+  <!-- Right pan -->
+  <path d="M326 302h96c-4 34-24 54-48 54s-44-20-48-54z" fill="url(#goldGrad)"/>
+  <!-- Base -->
+  <path d="M174 398c0-18 18-30 40-30h84c22 0 40 12 40 30v10H174v-10z" fill="url(#goldGrad)"/>
+  <rect x="148" y="408" width="216" height="18" rx="9" fill="#f3d67a"/>
+</svg>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abuelkher3344-del.github.io/mirath-zakat-calc/sitemap.xml
