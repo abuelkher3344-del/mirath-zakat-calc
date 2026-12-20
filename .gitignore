@@ -1,5 +1,36 @@
+# OS & Editor
 .DS_Store
 Thumbs.db
-*.log
-node_modules/
+desktop.ini
 .vscode/
+.idea/
+*.log
+*.tmp
+
+# Node & Build
+node_modules/
+dist/
+*.zip
+*.tar.gz
+*.aab
+*.apk
+
+# Secrets, Keys & Private Docs (NEVER commit)
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+signing-info.txt
+secrets/
+secrets.*
+credentials.*
+*secret*
+*password*
+05_مهم_جدا_لا_غنى_عنه/
+05_مهم_جداً_لا_غنى_عنه/
+الكلمات السرية ومفاتيح التحديثات المستقبلية/
