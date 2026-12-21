@@ -1,7 +1,7 @@
 /* Service Worker — حاسبة المواريث والزكاة والحقوق الشرعية */
 'use strict';
 
-const CACHE_NAME = 'mirath-zakat-v1';
+const CACHE_NAME = 'mirath-zakat-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -18,6 +18,7 @@ const CORE_ASSETS = [
   './js/will-builder.js',
   './js/camera-docs.js',
   './js/app.js',
+  './js/ads-config.js',
   './assets/icon.svg',
   './assets/icon-192x192.png',
   './assets/icon-512x512.png'

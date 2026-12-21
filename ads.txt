@@ -1,1 +1,3 @@
-google.com, pub-3333548941743323, DIRECT, f08c47fec0942fa0
+# ملف التحقق من البائعين المعتمدين لإعلانات الويب (ads.txt) — منظومة أبو الخير للتقنية
+# بعد اعتماد حساب Google AdSense، أزل علامة (#) من السطر التالي واستبدل pub-XXXXXXXXXXXXXXXX بمعرّف الناشر الفعلي:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

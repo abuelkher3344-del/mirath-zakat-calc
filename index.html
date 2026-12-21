@@ -16,7 +16,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192x192.png">
   <link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512x512.png">
   <link rel="apple-touch-icon" href="assets/icon-192x192.png">
-  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="manifest" href="https://abuelkher3344-del.github.io/mirath-zakat-app/manifest.webmanifest">
 
   <!-- Open Graph & Twitter -->
   <meta property="og:type" content="website">
@@ -177,6 +177,7 @@
             <div class="dropdown-menu">
               <a href="#trust-section">الضمانات والتوثيق<small>التنبيه الشرعي والقانوني وجاهزية TWA</small></a>
               <a href="#faq-section">الأسئلة الشائعة<small>إجابات مختصرة وواضحة</small></a>
+              <a href="https://abuelkher3344-del.github.io/mirath-zakat-app/?install=1" data-app-manifest="https://abuelkher3344-del.github.io/mirath-zakat-app/manifest.webmanifest">📲 تثبيت التطبيق المستقل<small>المواريث والزكاة برو — Standalone PWA</small></a>
               <a href="privacy.html">سياسة الخصوصية<small>حفظ البيانات محلياً على جهازك فقط</small></a>
               <a href="https://abuelkher3344-del.github.io/" target="_blank" rel="noopener noreferrer">بوابة أبو الخير للتقنية<small>العودة إلى المنظومة الرئيسية</small></a>
             </div>
@@ -191,6 +192,7 @@
           <option value="display">خط عناوين وبطاقات</option>
           <option value="formal">خط رسمي للوصايا</option>
         </select>
+        <a class="btn btn-install-app" href="https://abuelkher3344-del.github.io/mirath-zakat-app/?install=1" data-app-manifest="https://abuelkher3344-del.github.io/mirath-zakat-app/manifest.webmanifest" title="تثبيت تطبيق المواريث والزكاة برو المستقل (Standalone)" aria-label="تثبيت تطبيق المواريث والزكاة برو المستقل">📲 تثبيت التطبيق</a>
         <button type="button" id="themeToggleBtn" class="theme-toggle" aria-label="تبديل الوضع الليلي والنهاري">
           <span id="themeToggleIcon">🌙</span>
           <span id="themeToggleLabel">ليلي</span>
@@ -211,6 +213,7 @@
           </p>
           <div class="hero-actions">
             <a class="btn btn-gold" href="#mirath-section">ابدأ حساب المواريث</a>
+            <a class="btn btn-install-app" href="https://abuelkher3344-del.github.io/mirath-zakat-app/?install=1" data-app-manifest="https://abuelkher3344-del.github.io/mirath-zakat-app/manifest.webmanifest" title="تثبيت التطبيق المستقل بوضع standalone">📲 تثبيت التطبيق المستقل</a>
             <a class="btn btn-hero-outline" href="#will-section">إنشاء مسودة الوصية</a>
             <a class="btn btn-hero-outline" href="#camera-section">تصوير وصية بالكاميرا</a>
           </div>
@@ -232,6 +235,14 @@
         <span class="disclaimer-badge">تنبيه شرعي وقانوني</span>
         <span>جميع الحسابات والنماذج في هذه المنصة <strong>استرشادية وتثقيفية فقط</strong> ولا تغني عن الفتوى الشرعية المعتمدة أو دار الإفتاء أو القضاء المختص. جميع بياناتك وصورك تُحفظ محلياً على جهازك فقط.</span>
       </div>
+    </div>
+
+    <!-- Safe Ad Slot (header) — hidden when ADS_ENABLED is false or in standalone/print -->
+    <div class="container">
+      <aside class="akt-ad-slot no-print" aria-label="مساحة إعلانية" data-ad-site="mirath" data-ad-slot="header" data-ads-active="false">
+        <span class="akt-ad-slot-label">إعلان | ADVERTISEMENT</span>
+        <div class="akt-ad-slot-inner"></div>
+      </aside>
     </div>
 
     <!-- ==================== 1. Mirath Calculator ==================== -->
@@ -408,6 +419,14 @@
         </div>
       </div>
     </section>
+
+    <!-- Safe Ad Slot (inContent) -->
+    <div class="container">
+      <aside class="akt-ad-slot no-print" aria-label="مساحة إعلانية" data-ad-site="mirath" data-ad-slot="inContent" data-ads-active="false">
+        <span class="akt-ad-slot-label">إعلان | ADVERTISEMENT</span>
+        <div class="akt-ad-slot-inner"></div>
+      </aside>
+    </div>
 
     <!-- ==================== 5. Comprehensive Zakat Calculator ==================== -->
     <section class="calc-section" id="zakat-section">
@@ -760,6 +779,13 @@
         </div>
       </div>
     </section>
+    <!-- Safe Ad Slot (beforeFooter) -->
+    <div class="container">
+      <aside class="akt-ad-slot no-print" aria-label="مساحة إعلانية" data-ad-site="mirath" data-ad-slot="beforeFooter" data-ads-active="false">
+        <span class="akt-ad-slot-label">إعلان | ADVERTISEMENT</span>
+        <div class="akt-ad-slot-inner"></div>
+      </aside>
+    </div>
   </main>
 
   <!-- Document Fullscreen Preview Modal -->
@@ -772,6 +798,17 @@
       <img id="docModalImg" alt="معاينة المستند المصوّر">
     </div>
   </div>
+
+  <!-- Static Crawl-Friendly Legal Links Bar -->
+  <nav class="no-print" aria-label="الروابط القانونية الرسمية" style="background:#0f172a;border-top:1px solid rgba(148,163,184,0.2);padding:14px 20px;text-align:center;font-size:0.86rem;font-weight:700;">
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px 22px;">
+      <a href="privacy.html" style="color:#e2e8f0;text-decoration:none;">سياسة الخصوصية</a>
+      <a href="https://abuelkher3344-del.github.io/privacy-policy.html" target="_blank" rel="noopener noreferrer" style="color:#e2e8f0;text-decoration:none;">سياسة المنظومة وAdSense</a>
+      <a href="https://abuelkher3344-del.github.io/terms.html" target="_blank" rel="noopener noreferrer" style="color:#e2e8f0;text-decoration:none;">الشروط والأحكام</a>
+      <a href="https://abuelkher3344-del.github.io/about.html" target="_blank" rel="noopener noreferrer" style="color:#e2e8f0;text-decoration:none;">من نحن</a>
+      <a href="https://abuelkher3344-del.github.io/contact.html" target="_blank" rel="noopener noreferrer" style="color:#e2e8f0;text-decoration:none;">اتصل بنا</a>
+    </div>
+  </nav>
 
   <!-- Unified Abu Elkher Portal Footer -->
   <div id="abuelkher-unified-footer"></div>
@@ -788,5 +825,6 @@
   <script src="js/will-builder.js" defer></script>
   <script src="js/camera-docs.js" defer></script>
   <script src="js/app.js" defer></script>
+  <script src="js/ads-config.js" defer></script>
 </body>
 </html>
