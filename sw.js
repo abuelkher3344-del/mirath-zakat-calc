@@ -1,7 +1,7 @@
 /* Service Worker — حاسبة المواريث والزكاة والحقوق الشرعية */
 'use strict';
 
-const CACHE_NAME = 'mirath-zakat-v1';
+const CACHE_NAME = 'mirath-zakat-v2';
 const CORE_ASSETS = [
   './',
   './index.html',

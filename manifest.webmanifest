@@ -1,61 +1,62 @@
 {
-  "id": "./",
-  "name": "حاسبة المواريث والزكاة والحقوق الشرعية",
-  "short_name": "المواريث والزكاة",
-  "description": "منصة عربية شاملة لحساب المواريث وتصفية التركة والعدة الشرعية وحساب الزكاة وزكاة الفطر والكفارات وصانع مسودة الوصية مع تصوير المستندات بالكاميرا.",
+  "id": "/mirath-zakat-app/",
+  "name": "المواريث والزكاة برو — حاسبة المواريث والزكاة والحقوق الشرعية",
+  "short_name": "المواريث والزكاة برو",
+  "description": "التطبيق المستقل الرسمي لمنصة حاسبة المواريث والزكاة والحقوق الشرعية (Standalone PWA & Android TWA) — يثبّت التطبيق المستقل مباشرة.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "./index.html",
-  "scope": "./",
+  "start_url": "/mirath-zakat-app/",
+  "scope": "/mirath-zakat-app/",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#f6f8f7",
+  "orientation": "any",
+  "background_color": "#0f5132",
   "theme_color": "#0f5132",
   "categories": ["finance", "utilities", "education", "lifestyle"],
   "icons": [
     {
-      "src": "assets/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    },
-    {
-      "src": "assets/icon-192x192.png",
+      "src": "https://abuelkher3344-del.github.io/mirath-zakat-app/assets/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "assets/icon-512x512.png",
+      "src": "https://abuelkher3344-del.github.io/mirath-zakat-app/assets/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "https://abuelkher3344-del.github.io/mirath-zakat-app/assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://abuelkher3344-del.github.io/mirath-zakat-app/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
   ],
   "shortcuts": [
     {
-      "name": "حاسبة المواريث",
+      "name": "حاسبة المواريث والتركة",
       "short_name": "المواريث",
-      "url": "./index.html#mirath-section"
+      "url": "/mirath-zakat-app/?tab=mirath"
     },
     {
-      "name": "تصفية التركة",
-      "short_name": "التركة",
-      "url": "./index.html#estate-section"
+      "name": "الزكاة والعدة الشرعية",
+      "short_name": "الزكاة والعدة",
+      "url": "/mirath-zakat-app/?tab=zakat"
     },
     {
-      "name": "حاسبة الزكاة",
-      "short_name": "الزكاة",
-      "url": "./index.html#zakat-section"
-    },
-    {
-      "name": "العدة الشرعية",
-      "short_name": "العدة",
-      "url": "./index.html#iddah-section"
-    },
-    {
-      "name": "صانع الوصية والكاميرا",
+      "name": "الوصية والكاميرا",
       "short_name": "الوصية",
-      "url": "./index.html#will-section"
+      "url": "/mirath-zakat-app/?tab=will"
+    },
+    {
+      "name": "دليل إعلام الوراثة",
+      "short_name": "إعلام الوراثة",
+      "url": "/mirath-zakat-app/?tab=guide"
     }
   ]
 }
